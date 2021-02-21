@@ -30,4 +30,6 @@ Niyah Baptiste - HIST207 - F2020 - MSWORD.docx
 
 Raven Albin - HIST207 - Sp2020 - MSWORD.docx
 
+Sarah Collins - MSWORD - HIST207 - Sp2020.docx
+
 
