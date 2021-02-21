@@ -32,4 +32,6 @@ Raven Albin - HIST207 - Sp2020 - MSWORD.docx
 
 Sarah Collins - MSWORD - HIST207 - Sp2020.docx
 
+Sarah Dudick - MSWORD.docx
+
 
