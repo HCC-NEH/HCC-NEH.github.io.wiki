@@ -34,4 +34,6 @@ Sarah Collins - MSWORD - HIST207 - Sp2020.docx
 
 Sarah Dudick - MSWORD.docx
 
+Sarah Dudick - MSWORD 2.docx **IMAGES ASSOCIATED-NEEDS SPECIAL ATTENTION**
+
 
