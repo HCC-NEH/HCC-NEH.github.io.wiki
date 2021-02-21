@@ -27,3 +27,7 @@ Mia Bray - HIST207 - Sp2020 - MSWORD.docx
 Mibi Olorunfemi - MSWORD.docx
 
 Niyah Baptiste - HIST207 - F2020 - MSWORD.docx
+
+Raven Albin - HIST207 - Sp2020 - MSWORD.docx
+
+
