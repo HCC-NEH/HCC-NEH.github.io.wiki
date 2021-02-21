@@ -1,4 +1,5 @@
 Amelia Lobb - MSWORD.docx
+
 Brett McGheeghan - HIST207 - SP2020 - MSWORD.docx
 Joyce Davis - MSWORD.docx
 HIST104 - MSWORD.docx - STATUS: COMPLETE (11/11 Student Reflections)
