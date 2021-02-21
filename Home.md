@@ -16,7 +16,7 @@ Hunter Blair - HIST104 - F2019 - MSWORD.docx
 
 Jackie Wroe - HIST104 - 2019 - MSWORD.docx
 
-Jackie Wroe - HIST104 - F2019 - MSWORD.docx SPECIAL CARE NEEDED!
+Jackie Wroe - HIST104 - F2019 - MSWORD.docx **IMAGES ASSOCIATED-NEEDS SPECIAL ATTENTION**
 
 Justin Brown - MSWORD.docx
 
