@@ -36,4 +36,10 @@ Sarah Dudick - MSWORD.docx
 
 Sarah Dudick - MSWORD 2.docx **IMAGES ASSOCIATED-NEEDS SPECIAL ATTENTION**
 
+Savannah Cash - MSWORD.docx
+
+Terra Mobley - Civil Rights in Maryland - SDEV110 - MSWORD.docx
+
+Tika Sampson - Humanities Career Day - MSWORD.docx
+
 
