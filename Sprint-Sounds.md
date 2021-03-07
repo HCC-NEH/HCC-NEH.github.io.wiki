@@ -1,3 +1,3 @@
 * Sprint start = Duck Quack
 
-* Sprint End = Airhorn
+* Sprint End = John Cena
